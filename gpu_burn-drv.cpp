@@ -883,7 +883,7 @@ int main(int argc, char **argv) {
                 thisParam++;
             }
         }
-        if (argc >= 2 && strncmp(argv[i], "-stts", 2) == 0) {
+        if (argc >= 2 && strncmp(argv[i], "-stts", 5) == 0) {
             thisParam++;
 
             if (argv[i + 1]) {
